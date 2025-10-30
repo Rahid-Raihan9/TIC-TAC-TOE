@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+/* index.css */
+.square {
+  @apply bg-blue-50 border border-gray-600 h-16 w-16 m-2 text-xl font-bold rounded-lg shadow-md hover:bg-blue-100 transition;
+}
